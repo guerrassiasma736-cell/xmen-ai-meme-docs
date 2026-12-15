@@ -1,0 +1,4 @@
+site_name: X-Men AI Video Meme Docs
+site_description: Complete reference guide to creating the viral To Me, My X-Men AI video meme from 1 to 9 portraits.
+nav:
+  - Home: index.md
