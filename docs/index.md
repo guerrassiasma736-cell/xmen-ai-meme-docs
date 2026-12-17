@@ -12,7 +12,7 @@ Following Marvel's November 2026 "To me, my X-Men" trailer drop, creators across
 
 ## How Flexible Cast Filling Works
 
-You do not need to organize a nine-person photo shoot before trying the trend. Inside the [To Me, My X-Men AI meme studio](https://creatememe.video/to-me-my-x-men-ai), uploading a single portrait for any role—such as the glowing red-visor leader or thunder warrior—is enough to start a render. Any character slots left empty automatically render with original fictional stand-ins so the battlefield lineup looks complete whether you cast one person or all nine.
+You do not need to organize a nine-person photo shoot before trying the trend. Inside the [To Me, My X-Men AI meme studio](https://creatememe.video/to-me-my-x-men-ai?ref=readthedocs), uploading a single portrait for any role—such as the glowing red-visor leader or thunder warrior—is enough to start a render. Any character slots left empty automatically render with original fictional stand-ins so the battlefield lineup looks complete whether you cast one person or all nine.
 
 ## Step-by-Step Creation Workflow
 
@@ -34,4 +34,4 @@ To preserve strong facial likenesses across fast CGI camera pans:
 
 If a render fails unexpectedly or an upload fails quality validation, credits are refunded automatically. For privacy, source photos and completed video exports are automatically deleted after 7 days.
 
-Looking for more ready-to-render viral video memes after your X-Men recast? Browse heavy-metal pet headbanging clips, singing birthday dogs, and trending dance templates on [CreateMeme](https://creatememe.video).
+Looking for more ready-to-render viral video memes after your X-Men recast? Browse heavy-metal pet headbanging clips, singing birthday dogs, and trending dance templates on [CreateMeme](https://creatememe.video?ref=readthedocs).
